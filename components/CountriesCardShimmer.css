@@ -1,0 +1,40 @@
+.shimmer-card {
+    height: 300px;
+    --shimmer-color: #f6f4f4;
+    --class-color: #a9a8a8;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; 
+    background-color: var(--shimmer-color);
+}
+
+main.dark .shimmer-card {
+    --shimmer-color: #686868;
+    --class-color: #3f3f3f; 
+}
+
+.sub-class {
+    height: 30px; 
+    width: 80%;  
+    margin: 3px;
+    background-color: var(--class-color);
+    overflow: hidden;
+}
+
+.shimmer-card :nth-child(even) {
+    width: 63%;
+}
+
+.shimmer-card :nth-last-child(-n+1) {
+    width: 40%;
+}
+
+.img-class {
+    height: calc(300px - 30px); 
+    margin-bottom: 10px;
+    width: 100%; 
+    background-color: var(--class-color);
+    overflow: hidden;
+}

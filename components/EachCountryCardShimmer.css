@@ -1,0 +1,24 @@
+.shimmer-main{
+    background-color: #eee
+}
+.shimmer-img{
+    margin: 10px;
+    height: 300px;
+    width: 30vw;
+    background-color: #c0c0c0
+}
+
+.name{
+    height: 30px;
+    width: 20vw;
+    background-color: #c0c0c0;
+}
+
+.details-text-shimmer{
+    height: 300px;
+    width: 30vw;
+    background-color: #c0c0c0;
+    margin-top: 15px;
+}
+
+
